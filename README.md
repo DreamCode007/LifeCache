@@ -5,7 +5,7 @@
 [![Flutter](https://img.shields.io/badge/Flutter-mobile%20app-02569B?logo=flutter&logoColor=white)](https://flutter.dev/)
 [![Dart](https://img.shields.io/badge/Dart-3.11%2B-0175C2?logo=dart&logoColor=white)](https://dart.dev/)
 [![Python](https://img.shields.io/badge/Python-backend-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Download APK](https://img.shields.io/badge/Download-APK-3DDC84?logo=android&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY/releases/latest)
+[![Download APK](https://img.shields.io/badge/Download-APK-3DDC84?logo=android&logoColor=white)](https://github.com/DreamCode007/LifeCache/releases/latest)
 
 <!-- Replace YOUR_GITHUB_USERNAME/YOUR_REPOSITORY in the APK badge after publishing. -->
 
